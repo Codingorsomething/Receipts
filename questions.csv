@@ -1,0 +1,26 @@
+level,question,expected
+easy,How many total credits are proposed for the four-year B.Tech/B.E. programme in AI&DS?,163
+easy,How many credits does one hour of lecture per week carry?,1 Credit
+easy,How many credits does one hour of practical per week carry?,0.5 Credit
+easy,How many credits are allocated to Humanities and Social Science courses?,15
+easy,How many credits are allocated to Basic Science courses?,23
+easy,How many credits are allocated to Engineering Science courses?,22
+easy,How many credits are allocated to Professional Elective courses?,18
+easy,How many credits are allocated to Open Elective courses?,15
+easy,"How many credits are allocated to project work, seminar and internship?",16
+easy,What is the duration of the mandatory student induction programme?,Three-week
+hard,What is the suggested weightage for internal assessment and the end-semester examination in theory courses?,40%;60%
+hard,What is the suggested weightage for internal assessment and the end-semester examination in practical courses?,60%;40%
+hard,What minimum mark must a student obtain separately in both internal assessment and end-semester examinations to pass?,40%;individually
+hard,"What grade is assigned for marks from 91 to 100, and what grade is assigned for marks below 40?",AA/A+;FF/F
+hard,"In the course-level coding scheme, what do odd and even suffix numbers indicate, and what does the hundreds digit signify?",odd semester;even semester;year
+hard,"What are the course code, title and credit value of Mathematics–III (Probability and Statistics)?",BS201;Mathematics-III;4
+hard,"What are the course code, title and credit value of Introduction to Data Structures and Algorithms?",ES203;Introduction to Data Structures and Algorithms;3
+hard,"In which semester is PC208 Machine Learning offered, and how many credits does it carry?",IV;3
+hard,"What are the course code, title and credit value of Applied AI?",PC305;Applied AI;4.5
+hard,"What are the course code, title and credit value of the Summer Internship–II?",EEC403;Summer Internship-II;3
+unanswerable,What is the annual tuition fee for this programme?,NONE
+unanswerable,Who is the current Vice Chancellor of IIT Madras?,NONE
+unanswerable,What was the average placement salary in 2025?,NONE
+unanswerable,How many hostel rooms must a college provide?,NONE
+unanswerable,What GPU model must the AI lab purchase?,NONE
